@@ -31,3 +31,7 @@
 应用入口：`docs/showcase.js`；控制器：`docs/interaction-control.js`；局部高清采样与材质融合：`docs/detail-quality.js`；展陈参数：`docs/showcase-config.js`。
 
 应用代码采用 MIT 许可证。Three.js 和原 GLB 的授权边界分别见 `licenses/THREE-LICENSE.txt` 与 `ASSETS.md`。模型的真实三角形、纹理和双手原始形状未修改；近距离清晰度受原 GLB 精度限制。
+
+## 模型传输与校验
+
+原 GLB 按字节分段保存在 `docs/assets/models/bronze-*.bin`，网页并行下载后校验长度与 SHA-256，重组原始 GLB 再交给 GLTFLoader。原模型 SHA-256：`3deb6c1116c09a7cac4fdb2e5802d0f019330ceb4738319fad5d37f56e0ef19a`。分段仅改变传输方式，不改变几何、材质或纹理。

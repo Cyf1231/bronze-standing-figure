@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "byteLength": 13265744,
+  "sha256": "3deb6c1116c09a7cac4fdb2e5802d0f019330ceb4738319fad5d37f56e0ef19a",
+  "parts": [
+    "bronze-000.bin",
+    "bronze-001.bin",
+    "bronze-002.bin",
+    "bronze-003.bin",
+    "bronze-004.bin",
+    "bronze-005.bin",
+    "bronze-006.bin",
+    "bronze-007.bin",
+    "bronze-008.bin",
+    "bronze-009.bin",
+    "bronze-010.bin",
+    "bronze-011.bin",
+    "bronze-012.bin",
+    "bronze-013.bin",
+    "bronze-014.bin",
+    "bronze-015.bin",
+    "bronze-016.bin",
+    "bronze-017.bin",
+    "bronze-018.bin",
+    "bronze-019.bin",
+    "bronze-020.bin",
+    "bronze-021.bin",
+    "bronze-022.bin"
+  ]
+}

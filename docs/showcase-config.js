@@ -1,0 +1,38 @@
+export const config = {
+  categoryEn: 'BRONZE STANDING FIGURE', titleZh: '青铜大立人像', aliasEn: 'Sanxingdui Digital Archaeology Exhibition', introZh: '文物细节探索',
+  bodyZh: '青铜大立人像代表古蜀文明中祭祀权力与礼仪形象，高冠、华服与环握双手构成其核心识别特征。',
+  archive: [['文物名称', '青铜大立人像'], ['出土地点', '四川广汉三星堆遗址二号祭祀坑'], ['文化背景', '古蜀文明'], ['主要特征', '高冠华服、环握双手、纹饰浮雕']],
+  features: ['高冠华服', '环握双手', '古蜀祭祀'],
+  palette: [{ name: '青铜绿', color: '#55766A' }, { name: '土沁褐', color: '#7A5C47' }, { name: '玄黑', color: '#101917' }, { name: '黄铜残色', color: '#C8A268' }],
+  craftTags: ['范铸法', '分铸拼接', '纹饰浮雕', '高大型青铜造像'],
+  labels: { palette: '主要颜色', paletteEn: 'main color', craft: '工艺线索', craftEn: 'craft clues', restart: '重启', index: '01 / 01', loading: '正在读取青铜形貌', sampling: '正在采集十八万束微光', error: '展陈加载失败' },
+  // Original geometry faces +X. Only the display coordinate frame is corrected; GLB bytes are unchanged.
+  modelPath: './assets/models/model-manifest.json', modelRotation: [0, -Math.PI / 2, 0],
+  theme: { background: '#101917', gold: '#DCA852', text: '#EFE6CF', secondary: 'rgba(239,230,207,.68)', muted: 'rgba(239,230,207,.38)', accent: '#61B89F' },
+  duration: 10, particleCount: 180000, detailSamplingRatio: .15,
+  referenceViewport: { width: 1280, height: 720 }, referencePointSize: 1.02, layoutScaleMode: 'safe-frame-min',
+  referenceTypography: { category: 19, title: 46, alias: 15.5, intro: 18, body: 14, feature: 16, label: 14.5, subtitle: 11, tag: 12, footer: 12 },
+  referenceTextLayout: { left: 54, top: 52, width: 414, categoryGap: 15, aliasGap: 10, introGap: 27, bodyGap: 21, featuresGap: 18, metadataGap: 25, archiveGap: 27, lineHeight: 1.9, footerInset: 54, footerBottom: 27, buttonWidth: 64, buttonHeight: 31 },
+  camera: { fov: 35, modelHeight: 2, screenHeight: .86, centerX: .69, pixelRatioMax: 1.5 },
+  motion: { breathing: .0011, float: .004, rotation: .075, slideIn: .28, slideOut: -.65 },
+  timeline: { riseStart: .08, riseEnd: 2.9, textStart: .75, textDuration: .65, textStagger: [0,.08,.15,.24], typeStart: 1.55, typeEnd: 5.05, metadataStart: 2.75, featuresStart: [3.25,3.6,3.95], textOut: 7.2, textOutDuration: .65, dissolveStart: 7.4, dissolveEnd: 9.1, fadeStart: 8.8, fadeEnd: 9.8 },
+  appearance: { opacity: .96, edgeBoost: .06, brightness: 2.8, depthAlphaCutoff: .035 },
+  modes: [{ id: 'auto', label: '自动展陈' }, { id: 'free', label: '自由观察' }, { id: 'explore', label: '细节探索' }],
+  interaction: {
+    frontDirection: [1, 0, 0], upDirection: [0, 1, 0], transitionDuration: 1.05,
+    dampingFactor: .085, rotateSpeed: .65, zoomSpeed: .8, minDistance: 1.25, maxDistance: 8.5,
+    minDetailDistance: .38, maxDetailDistance: 3.8, horizontalRange: [-Infinity, Infinity], verticalRange: [.16, Math.PI - .16],
+    frontEnter: { horizontal: 12, vertical: 10 }, frontExit: { horizontal: 18, vertical: 16 },
+    stableDelay: .38, linearSpeedThreshold: .012, angularSpeedThreshold: .012, hotspotFade: .22,
+    overviewTarget: [0, 0, 0], returnLabel: '返回全貌', restartLabel: '重新开始十秒展陈',
+    autoHint: '十秒一轮 · 微光重塑古蜀形貌', freeHint: '左键拖动旋转 · 滚轮缩放 · 正面停稳后显示细节标记', detailHint: '围绕当前部位旋转 · 滚轮缩放 · 返回全貌继续探索',
+    readyStatus: '正面观察', movingStatus: '旋转观察', detailStatus: '局部观察',
+  },
+  // Original GLB surface coordinates obtained by +X ray intersections; target may lie between both hands.
+  details: [
+    { id: 'crown', name: '高冠', number: '01', anchor: [.017167408, .948, -.055], surfaceTriangle: 12995, target: [.025, .91, 0], distance: 1.13, localRadii: [.39,.32,.36], localCount: 72000, labelOffset: [116, -5], description: '高大的冠饰是青铜大立人像最鲜明的造型特征之一，体现出古蜀青铜造像独特的艺术表达。' },
+    { id: 'hands', name: '双手', number: '02', anchor: [.073697880, .66, -.08], surfaceTriangle: 4646, target: [.07, .674, 0], distance: 1.12, localRadii: [.38,.29,.38], localCount: 96000, labelOffset: [116, 26], description: '人物双手位于身体前方，呈环握姿态。其具体含义及原本是否持有器物，仍存在不同解释。' },
+    { id: 'robe', name: '衣纹', number: '03', anchor: [.064056128, .565, -.025], surfaceTriangle: 17358, target: [.065, .574, 0], distance: 1.03, localRadii: [.35,.29,.35], localCount: 96000, labelOffset: [106, 42], description: '人物身着具有装饰纹样的服饰，展现出古蜀青铜铸造工艺与礼仪文化的特色。' },
+  ],
+  localQuality: { pointSize: .64, cacheLimit: 2 },
+};
