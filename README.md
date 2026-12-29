@@ -2,6 +2,10 @@
 
 基于 Three.js 与真实 GLB 的交互式数字考古展陈，最终版 3.0。
 
+**在线体验：https://cyf1231.github.io/bronze-standing-figure/**
+
+公开访问无需登录 GitHub，也无需安装或运行本地启动器。
+
 ## 展陈功能
 
 - 180000 基础点构成完整人像，十秒循环聚合与消散。
@@ -14,13 +18,11 @@
 
 ## 发布 GitHub Pages
 
-本项目无需构建，网站完整位于 `docs/`。在仓库 **Settings → Pages → Build and deployment** 中选择：
+本仓库已启用 GitHub Pages，使用 `.github/workflows/pages.yml` 自动部署 `docs/`。后续推送到 `main` 会自动更新网站。
 
-1. Source: **Deploy from a branch**。
-2. Branch: **main**，目录 **/docs**，点击 Save。
-3. 等 GitHub 显示部署完成，使用 Pages 给出的公开网址访问。
+Fork 后首次部署：在 **Settings → Pages → Build and deployment → Source** 中选择 **GitHub Actions**，然后在 Actions 页面运行 **Deploy exhibition to GitHub Pages**。首次启用 Pages 需要仓库管理员在网页设置中完成；工作流无须额外令牌或密钥。
 
-全部资源使用相对路径，可在 GitHub 项目子路径下运行。访客无需安装软件或启动本地服务，发布后也不依赖作者电脑保持开机。首次访问会加载约 13 MB 的 GLB，建议使用支持 WebGL2 的现代浏览器。
+全部资源使用相对路径，可在 GitHub 项目子路径下运行。首次访问加载约 13 MB 的模型，建议使用支持 WebGL2 的现代浏览器。
 
 ## 本地开发
 
